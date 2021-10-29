@@ -6,12 +6,12 @@
 ### action
 Folder zawierający funkcje wysyłające zapytania do bazy danych Firebase.
 ### components
-#### AppPage
-Strona główna Dziennika Malucha.
-#### FrontPage
-Folder zawierający podstrony Logowania, Rejestracji, Przypomnienia hasła i Profil. Do merge'owania z AppPage.
-#### KindergardenPage
-Strona każdego przedszkola.
+> #### AppPage
+> Strona główna Dziennika Malucha.
+> #### FrontPage
+> Folder zawierający podstrony Logowania, Rejestracji, Przypomnienia hasła i Profil. Do merge'owania z AppPage.
+> #### KindergardenPage
+> Strona każdego przedszkola.
 
 ### context
 Tutaj są funkcje odpowiedzialne za przechowywanie danych w trakcie trwania sesji. Posługujemy się hookiem useContext.
