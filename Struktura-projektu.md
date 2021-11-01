@@ -14,7 +14,7 @@ Folder zawierający funkcje wysyłające zapytania do bazy danych Firebase.
 > Strona każdego przedszkola.
 
 ### context
-Tutaj są funkcje odpowiedzialne za przechowywanie danych w trakcie trwania sesji. Posługujemy się hookiem useContext.
+Tutaj przechowywane są stany aplikacji. Posługujemy się React Context oraz hook'iem useContext.
 
 ### entities
 Folder z interfejsami używanymi w całym projekcie.
