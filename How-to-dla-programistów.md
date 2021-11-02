@@ -17,6 +17,19 @@ Do przechowywania stanów aplikacji używamy [Context'u](https://reactjs.org/doc
 
 
 ## Dependencies używane w projekcie:
+Instalacja pakietów:
+
+[NPM](https://docs.npmjs.com/cli/v7/commands/npm-install):
+
+`npm install sax`
+
+`npm install sax@0.1.1`
+
+[Yarn](https://yarnpkg.com/cli/add):
+
+`yarn add lodash`
+
+`yarn add lodash@1.2.3`
 
 *     "@fortawesome/fontawesome-free": "^5.15.3",
 *     "@fortawesome/fontawesome-svg-core": "^1.2.35",
