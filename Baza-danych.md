@@ -54,6 +54,7 @@ Nazwa obiektów tego dokumentu jest dniem, w którym dany jadłospis obowiązuje
 
 Zawiera ona dokumenty, który każdy jest osobną grupą.
 Każdy z dokumentów posiada nazwę oraz listę użytkowników przypisanych do danej grupy.
+
 **Obecnie grupy znajdują się w rozbudowie, więc dokumenty mogą być niekompletne**
 
 
